@@ -1,0 +1,19 @@
+[
+  {"q": "How do I detect SSH password guessing in auth.log?", "expect": "ssh_brute_force.md"},
+  {"q": "What is spraying versus brute force on logins?", "expect": "ssh_brute_force.md"},
+  {"q": "Word launching powershell with a Base64 command", "expect": "encoded_powershell.md"},
+  {"q": "How do I decode an EncodedCommand payload?", "expect": "encoded_powershell.md"},
+  {"q": "Malware checking in at regular intervals over DNS", "expect": "dns_beaconing.md"},
+  {"q": "Why do approved monitoring tools trigger beacon alerts?", "expect": "dns_beaconing.md"},
+  {"q": "Which registry key starts programs at logon?", "expect": "registry_run_key_persistence.md"},
+  {"q": "svhost.exe pretending to be svchost.exe", "expect": "masquerading_lookalike_binaries.md"},
+  {"q": "Why should passwords be salted?", "expect": "hashing_and_salting.md"},
+  {"q": "How does hybrid RSA and AES encryption work?", "expect": "symmetric_vs_asymmetric.md"},
+  {"q": "What does verifying a signature prove?", "expect": "digital_signatures.md"},
+  {"q": "How can an attacker intercept a key exchange?", "expect": "diffie_hellman_mitm.md"},
+  {"q": "Why is ECB mode insecure compared with CBC?", "expect": "block_cipher_modes.md"},
+  {"q": "How do I reduce false positives in a detection rule?", "expect": "false_positive_tuning.md"},
+  {"q": "What are the phases of incident response?", "expect": "incident_response_phases.md"},
+  {"q": "How should I preserve evidence before analysis?", "expect": "evidence_handling.md"},
+  {"q": "Which Sysmon event ID shows network connections?", "expect": "log_sources_cheat_sheet.md"}
+]
